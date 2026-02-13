@@ -1,0 +1,22 @@
+{
+  "name": "ai-agent-workflow-engine",
+  "version": "1.0.0",
+  "description": "AI Agent工作流自动化引擎 - 将复杂任务分解为可执行的自动化工作流",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node demo.js",
+    "test": "node test.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "workflow",
+    "automation",
+    "orchestration",
+    "task-queue"
+  ],
+  "author": "AI Agent",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
